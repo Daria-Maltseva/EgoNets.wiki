@@ -1,4 +1,4 @@
 Welcome to the EgoNets wiki!
 
-[[Data|data]]
+[[Data|data]]     
 [[Analysis|analysis]]
