@@ -39,8 +39,78 @@ NG extended (by 216 “name generator”)
 
 ## Итерация 3 
 Поиск дополнительных публикаций на основе мини-наборов данных.     
-### Набор NG (217 публикаций) 
-Через WoS2Pajek (запуск через Python) построены сети для Pajek. В Pajek сеть цитирований Cite - поиск наиболее цитируемых работ (hits and cited only), 10+ цитирований, получается таблица: 
+### Набор NG (216 публикаций) 
+Через WoS2Pajek (запуск через Python, ввод кода для импорта строчка за строчкой) построены сети для Pajek. 
+```
+number of works      =  8784
+number of authors    =  7126
+number of journals   =  1792
+number of keywords   =  1235
+number of records    =  216
+number of duplicates =  0
+```
+Место хранения файлов: 
+```
+*** FILES:
+year of publication partition: C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\Гранты РНФ\2025 Грант 118\DATA\NG\Networks_NG\Copy\Year.clu
+described / cited only partition: C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\Гранты РНФ\2025 Грант 118\DATA\NG\Networks_NG\Copy\DC.clu
+number of pages vector: C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\Гранты РНФ\2025 Грант 118\DATA\NG\Networks_NG\Copy\NP.vec
+citation network: C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\Гранты РНФ\2025 Грант 118\DATA\NG\Networks_NG\Copy\Cite.net
+works X journals network: C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\Гранты РНФ\2025 Грант 118\DATA\NG\Networks_NG\Copy\WJ.net
+works X keywords network: C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\Гранты РНФ\2025 Грант 118\DATA\NG\Networks_NG\Copy\WK.net
+works X authors  network: C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\Гранты РНФ\2025 Грант 118\DATA\NG\Networks_NG\Copy\WA.net
+```
+
+В Pajek сеть цитирований Cite - поиск наиболее цитируемых работ (hits and cited only). 
+Input degree partition: 
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0       123    1.4645       123    1.4645 SADRI_A(2018)90:1377
+         1      6925   82.4503      7048   83.9148 BONIKOWS_B(2006):
+         2       712    8.4772      7760   92.3920 FISCHER_C(2005)27:155
+         3       244    2.9051      8004   95.2971 BEARMAN_P(2004)94:89
+         4       115    1.3692      8119   96.6663 HILL_R(2003)14:53
+         5        72    0.8572      8191   97.5235 BERNARD_H(1982)11:30
+         6        51    0.6072      8242   98.1307 BERKMAN_L(1979)109:186
+         7        36    0.4286      8278   98.5594 MCPHERSO_J(1992)57:153
+         8        25    0.2977      8303   98.8570 COSTENBA_E(2003)25:283
+         9        16    0.1905      8319   99.0475 BREWER_D(1995)6:379
+        10         5    0.0595      8324   99.1070 FU_Y(2005)27:169
+        11        10    0.1191      8334   99.2261 HURLBERT_J(2000)65:598
+        12         7    0.0833      8341   99.3094 BURT_R(1986)8:149
+        13         4    0.0476      8345   99.3571 BERNARD_H(1984)13:495
+        14         6    0.0714      8351   99.4285 BURT_R(1997)19:355
+        15         7    0.0833      8358   99.5118 LAUMANN_E(1966):
+        16         2    0.0238      8360   99.5357 MATZAT_U(2010)32:105
+        17         6    0.0714      8366   99.6071 MOORE_G(1990)55:726
+        19         6    0.0714      8372   99.6785 MARSDEN_P(2005):8
+        20         4    0.0476      8376   99.7262 COLEMAN_J(1988)94:S95
+        22         2    0.0238      8378   99.7500 PAIK_A(2013)78:339
+        23         1    0.0119      8379   99.7619 VANDERPO_M(1993)15:49
+        25         1    0.0119      8380   99.7738 BURT_R(1992):
+        26         1    0.0119      8381   99.7857 MARSDEN_P(2003)25:1
+        30         1    0.0119      8382   99.7976 STRAITS_B(2000)22:123
+        31         1    0.0119      8383   99.8095 RUAN_D(1998)20:247
+        32         1    0.0119      8384   99.8214 BREWER_D(2000)22:29
+        33         1    0.0119      8385   99.8333 WELLMAN_B(1990)96:558
+        36         2    0.0238      8387   99.8571 WELLMAN_B(1979)84:1201
+        38         1    0.0119      8388   99.8690 CAMPBELL_K(1991)13:203
+        39         3    0.0357      8391   99.9048 BAILEY_S(1999)21:287
+        41         1    0.0119      8392   99.9167 BEARMAN_P(2004)83:535
+        45         1    0.0119      8393   99.9286 FISCHER_C(1982):
+        54         1    0.0119      8394   99.9405 MCPHERSO_M(2006)71:353
+        60         1    0.0119      8395   99.9524 GRANOVET_M(1973)78:1360
+        72         1    0.0119      8396   99.9643 MARIN_A(2007)19:163
+        74         1    0.0119      8397   99.9762 MARIN_A(2004)26:289
+        78         1    0.0119      8398   99.9881 BURT_R(1984)6:293
+        80         1    0.0119      8399  100.0000 MARSDEN_P(1987)52:122
+ ----------------------------------------------------------------
+       Sum      8399  100.0000
+```
+У 82% публикаций всего 1 цитирование; 123 работы не процитированы вообще (это работы-хиты без цитирований).     
+
+Смотрим на 10+ цитирований (это около 1% публикаций), получается таблица: 
 ```
 name	Число цит	Номер по убыванию	Номер узла 	WoSline	author	title	journal	year	code	
 MARSDEN_P(1987)52:122	80	1	13	NA	NA	NA	NA	1987	NA	
@@ -125,6 +195,130 @@ WASSERMA_S(1994):CBO9780511815478	10	76	74	NA	NA	NA	NA	1994	NA
 MCCARTY_C(2019):	10	79	80	NA	NA	NA	NA	2019	NA	
 ```
 Почти все работы без описаний - наши работы из [списка](https://docs.google.com/document/d/1fHVCeYOGlpNw_YefSSMHhGly35UFih7aM6Lu-SyPgKw/edit?tab=t.rgjstvvba5us). Одна работа из списка (Marin, 2007) относится к хитам, работа Kogovšek (2005) не находится в списке топ-цитируемых работ.     
+Файл сохранен как `titles_NG_MostCited.xls`.     
 
 Дальше стратегия: отобрать работы без описаний выше порогового значения, найти их в WoS, добавить в массив. 
+
+### Набор PG (95 публикаций) 
+
+```
+number of works      =  3743
+number of authors    =  2632
+number of journals   =  899
+number of keywords   =  737
+number of records    =  95
+number of duplicates =  0
+```
+```
+*** FILES:
+year of publication partition: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/PG/Networks_PG\Year.clu
+described / cited only partition: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/PG/Networks_PG\DC.clu
+number of pages vector: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/PG/Networks_PG\NP.vec
+citation network: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/PG/Networks_PG\Cite.net
+works X journals network: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/PG/Networks_PG\WJ.net
+works X keywords network: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/PG/Networks_PG\WK.net
+works X authors  network: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/PG/Networks_PG\WA.net
+```
+В сети цитирований 3743 работ. Input degree partition: 
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0        54    1.4427        54    1.4427 YUE_Z(2013)50:1704
+         1      3166   84.5846      3220   86.0273 ALBA_R(1997)31:826
+         2       305    8.1485      3525   94.1758 BIAN_Y(2004)3:136
+         3        81    2.1640      3606   96.3398 ABBOTT_S(2008)13:874
+         4        34    0.9084      3640   97.2482 LIN_N(2002):
+         5        25    0.6679      3665   97.9161 BERKMAN_L(2000)51:843
+         6        15    0.4007      3680   98.3169 HAINES_V(2011)52:58
+         7        15    0.4007      3695   98.7176 CARPIANO_R(2011)17:606
+         8         8    0.2137      3703   98.9313 PUTNAM_R(1999):
+         9         7    0.1870      3710   99.1184 MOORE_S(2011)17:536
+        10         5    0.1336      3715   99.2519 TREIMAN_D(1977):
+        11         4    0.1069      3719   99.3588 PUTNAM_R(1993):
+        12         1    0.0267      3720   99.3855 VANDER_G(2005):
+        13         1    0.0267      3721   99.4122 PUTNAM_R(2000):
+        14         1    0.0267      3722   99.4390 BOURDIEU_P(1984):CH15
+        15         2    0.0534      3724   99.4924 LIN_N(2000)29:785
+        16         4    0.1069      3728   99.5993 VANDER_G(2005)27:1
+        17         3    0.0801      3731   99.6794 LI_Y(2008)59:391
+        19         1    0.0267      3732   99.7061 LIN_N(2001):
+        20         2    0.0534      3734   99.7596 LIN_N(2001):57
+        22         1    0.0267      3735   99.7863 LIN_N(2001):CBO9780511815447
+        23         1    0.0267      3736   99.8130 LIN_N(2008):1
+        24         2    0.0534      3738   99.8664 LIN_N(2001):14691930410550381
+        25         2    0.0534      3740   99.9199 LIN_N(1999)25:467
+        28         1    0.0267      3741   99.9466 COLEMAN_J(1988)94:S95
+        33         1    0.0267      3742   99.9733 GRANOVET_M(1973)78:1360
+        52         1    0.0267      3743  100.0000 LIN_N(1986)8:365
+ ----------------------------------------------------------------
+       Sum      3743  100.0000
+```
+85% работ процитированы 1 раз, 54 работs (хиты) не имеют цитирований.     
+Только 27 работ имеют более 10 цитирований (но это 0.6 всех работ). Чтобы был также ~ 1%, возьмем 8+ цитирований = 48 работ.    
+```
+(Binarized partition based on threshold) 
+Operations - Network + Partition - Extract [1]
+(Vector - Input degree) 
+Operations - Vector + Partition - Extract [1]
+(Vector - Show +48) 
+(Save network PG_Cite_MostCited) 
+```
+Работаем с сетью `PG_Cite_MostCited`. Используем [код в R](https://github.com/Daria-Maltseva/useful/wiki#get-data-out-of-titles-file), чтобы получить описания работ. Получаем файл `PG_titles_MC.xls`. В сети узлы расположены по порядку, от 1 до конечного (в данном случае 48). Чтобы добавить к ним значения по цитированиям, берем получившийся файл с titles (где узлы по номерам, по возрастанию) и добавляем туда табличку из Vector - Show - +48 (показываем верхние значения по количеству узлов в сети), которую предварительно сортируем по значению Vertex (можно потом проверить, что узлы называются одинаково, через формулу ... = ...). Затем уже табличку сортируем по числу цитирований.     
+В табличку `PG_titles_MC.xls` нужно добавить полные названия работ.     
+
+### Набор RG (73 публикации) 
+
+```
+number of works      =  3010
+number of authors    =  2292
+number of journals   =  881
+number of keywords   =  609
+number of records    =  73
+number of duplicates =  0
+```
+```
+*** FILES:
+year of publication partition: C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\Гранты РНФ\2025 Грант 118\DATA\RG\Networks_RG\Year.clu
+described / cited only partition: C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\Гранты РНФ\2025 Грант 118\DATA\RG\Networks_RG\DC.clu
+number of pages vector: C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\Гранты РНФ\2025 Грант 118\DATA\RG\Networks_RG\NP.vec
+citation network: C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\Гранты РНФ\2025 Грант 118\DATA\RG\Networks_RG\Cite.net
+works X journals network: C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\Гранты РНФ\2025 Грант 118\DATA\RG\Networks_RG\WJ.net
+works X keywords network: C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\Гранты РНФ\2025 Грант 118\DATA\RG\Networks_RG\WK.net
+works X authors  network: C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\Гранты РНФ\2025 Грант 118\DATA\RG\Networks_RG\WA.net
+```
+Input degree partition: 
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0        44    1.4618        44    1.4618 VANDERGA_M(2005)27:1
+         1      2612   86.7774      2656   88.2392 BAKKER_B(1997)40:1
+         2       224    7.4419      2880   95.6811 [ANONYMO(1947):
+         3        50    1.6611      2930   97.3422 ERICKSON_B(1996)102:217
+         4        26    0.8638      2956   98.2060 CAMPBELL_K(1991)13:203
+         5        13    0.4319      2969   98.6379 FLAP_H(1999)20:5
+         6        13    0.4319      2982   99.0698 COLEMAN_J(1990):
+         7         3    0.0997      2985   99.1694 BURT_R(1992):
+         8         5    0.1661      2990   99.3355 MARSDEN_P(1987)52:122
+         9         4    0.1329      2994   99.4684 SNIJDERS_T(1999)XX:27
+        10         2    0.0664      2996   99.5349 MCPHERSO_M(2001)27:415
+        12         3    0.0997      2999   99.6346 LIN_N(1999)25:467
+        13         2    0.0664      3001   99.7010 LIN_N(2001):
+        14         3    0.0997      3004   99.8007 LIN_N(2001):CBO9780511815447
+        15         1    0.0332      3005   99.8339 MCCALLIS_L(1978)7:131
+        18         2    0.0664      3007   99.9003 GRANOVET_M(1973)78:1360
+        23         1    0.0332      3008   99.9336 COLEMAN_J(1988)94:S95
+        36         1    0.0332      3009   99.9668 WEBBER_M(2007)65:481
+        46         1    0.0332      3010  100.0000 VANDER_G(2005)27:1
+ ----------------------------------------------------------------
+       Sum      3010  100.0000
+```
+87% работ процитированы 1 раз, 44 работы не процитированы ни разу. Чтобы было около 1% цитируемых работ, можем взять пороговое значение 6+ = 41 работа. 
+Создала таблицу `RG_titles_MC.xls`.      
+
+Вопросы на текущий момент:     
+- Что если работы в списке цитируют работы из другого направления? 
+- Что если работы цитируют общие работы (Грановетер 1973)? 
+
+
+
 
