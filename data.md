@@ -381,3 +381,51 @@ DA 2026-08-26
 ER
 ```
 
+### Resource generator 
+RG = 73 публикации      
+RG_upd = 150 публикаций 
+
+<img width="1078" height="689" alt="image" src="https://github.com/user-attachments/assets/02ab5179-f165-4fa4-bd73-14253cb28470" />
+
+При этом встречается такое: 
+```
+PT J
+AU HELLER, FJ
+AF HELLER, FJ
+TI NEW GENERATION
+SO PUBLIC ADMINISTRATION REVIEW
+LA English
+DT Letter
+NR 0
+TC 1
+Z9 1
+U1 0
+U2 0
+PU AMER SOC PUBLIC ADMIN
+PI WASHINGTON
+PA 1120 G STREET WASHINGTON, DC 20005
+SN 0033-3352
+J9 PUBLIC ADMIN REV
+JI Public Adm. Rev.
+PY 1969
+VL 29
+IS 3
+BP 329
+EP 330
+DI 10.2307/973555
+PG 2
+WC Public Administration
+WE Social Science Citation Index (SSCI)
+SC Public Administration
+GA Y4995
+UT WOS:A1969Y499500024
+DA 2026-08-26
+ER
+```
+```
+TI NEW GENERATION
+SO AMERICAN JOURNAL OF OBSTETRICS AND GYNECOLOGY
+...
+PY 1970
+```
+ 
