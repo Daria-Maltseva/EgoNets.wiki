@@ -337,7 +337,7 @@ NG_upd = 317 публикаций
 PG = 95 публикаций     
 PG_upd = 146 публикаций      
 
-<img width="1369" height="826" alt="image" src="https://github.com/user-attachments/assets/037bb653-9970-4c03-9c1b-3c7a16bd9849" />
+<img width="1119" height="524" alt="image" src="https://github.com/user-attachments/assets/58ffe7f7-95b1-4761-8b00-89115b6515c7" />
     
 Здесь также вижу прирост по годам, первая статья - 1938 год. Но она как будто не относится к теме: 
 ```
@@ -428,4 +428,4 @@ SO AMERICAN JOURNAL OF OBSTETRICS AND GYNECOLOGY
 ...
 PY 1970
 ```
- 
+Здесь есть слово generation (сходное с generator). 
