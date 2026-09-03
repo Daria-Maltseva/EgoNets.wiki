@@ -437,4 +437,80 @@ PY 1970
 Создаем обновленные наборы данных (из папок Initial и Saturation Search). В папке "4_Full dataset" формируем новые массивы.    
 
 ## Name generator 
-217 + 40 (в списке 50, но не все нашлись).
+216 + 40 (в списке 50, но не все нашлись) = 256
+```
+number of works      =  9331
+number of authors    =  6274
+number of journals   =  1823
+number of keywords   =  1254
+number of records    =  256
+number of duplicates =  19
+clean WoS data  : clean.WoS
+works + titles  : titles.csv
+works index file: vtxIndex.txt
+```
+
+```
+*** FILES:
+year of publication partition: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/4_Full dataset/NG/Networks_NG_full\Year.clu
+described / cited only partition: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/4_Full dataset/NG/Networks_NG_full\DC.clu
+number of pages vector: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/4_Full dataset/NG/Networks_NG_full\NP.vec
+citation network: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/4_Full dataset/NG/Networks_NG_full\Cite.net
+works X journals network: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/4_Full dataset/NG/Networks_NG_full\WJ.net
+works X keywords network: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/4_Full dataset/NG/Networks_NG_full\WK.net
+works X authors  network: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/4_Full dataset/NG/Networks_NG_full\WA.net
+```
+
+## Position generator 
+95 + 12 = 107 
+
+```
+number of works      =  4171
+number of authors    =  2891
+number of journals   =  928
+number of keywords   =  749
+number of records    =  107
+number of duplicates =  5
+clean WoS data  : clean.WoS
+works + titles  : titles.csv
+works index file: vtxIndex.txt
+```
+
+```
+*** FILES:
+year of publication partition: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/4_Full dataset/PG/Networks_PG_full\Year.clu
+described / cited only partition: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/4_Full dataset/PG/Networks_PG_full\DC.clu
+number of pages vector: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/4_Full dataset/PG/Networks_PG_full\NP.vec
+citation network: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/4_Full dataset/PG/Networks_PG_full\Cite.net
+works X journals network: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/4_Full dataset/PG/Networks_PG_full\WJ.net
+works X keywords network: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/4_Full dataset/PG/Networks_PG_full\WK.net
+works X authors  network: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/4_Full dataset/PG/Networks_PG_full\WA.net
+finished: Thu Sep  3 23:38:32 2026
+```
+
+## Resource generator 
+73 + 6 = 79 
+
+```
+number of works      =  3252
+number of authors    =  2477
+number of journals   =  897
+number of keywords   =  609
+number of records    =  79
+number of duplicates =  6
+clean WoS data  : clean.WoS
+works + titles  : titles.csv
+works index file: vtxIndex.txt
+```
+
+```
+*** FILES:
+year of publication partition: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/4_Full dataset/RG/Networks_RG_full\Year.clu
+described / cited only partition: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/4_Full dataset/RG/Networks_RG_full\DC.clu
+number of pages vector: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/4_Full dataset/RG/Networks_RG_full\NP.vec
+citation network: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/4_Full dataset/RG/Networks_RG_full\Cite.net
+works X journals network: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/4_Full dataset/RG/Networks_RG_full\WJ.net
+works X keywords network: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/4_Full dataset/RG/Networks_RG_full\WK.net
+works X authors  network: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/4_Full dataset/RG/Networks_RG_full\WA.net
+finished: Thu Sep  3 23:42:50 2026
+```
