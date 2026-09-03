@@ -319,6 +319,65 @@ Input degree partition:
 - Что если работы в списке цитируют работы из другого направления? 
 - Что если работы цитируют общие работы (Грановетер 1973)? 
 
+# Итерация 4 
+Мы просмотрели вручную публикации из топ-цитирований и отобрали работы, которые нужно добавить в наш датасет (для saturation search). Положила в папку "2025 Грант 118\DATA\ДАННЫЕ\Saturation search" (списки с комментариями и выгрузки дополнительных статей).       
+Идея заключалась в том, чтобы к имеющимся 3 наборам данных добавить дополнительные статьи, и дальше делать анализ на полученных массивах. Но при обсуждении на встрече выяснилось, что по аналогичным запросам в WoS находится другое количество статей (больше). В связи с этим возникла потребность сравнить попарно наборы данных, чтобы понять, что в них изменилось. Это делается ниже. 
 
+## Сравнение наборов данных 
+Самое простое - сравнить наборы данных по годам публикации, т.к. есть гипотеза, что большее количество статей в более поздних наборах связано с индексацией недавних работ. Файлы с данными в папке "Гранты РНФ\2025 Грант 118\DATA\ДАННЫЕ" (Initial / Updated Search). 
 
+### Name generator 
+NG = 216 публикаций     
+NG_upd = 317 публикаций      
+Во втором массиве более ранние публикации (до 1991 г.) + больше публикаций за недавнее время (за каждый год есть прирост).      
+
+<img width="1144" height="632" alt="image" src="https://github.com/user-attachments/assets/c5bc7d89-4f8d-4ff2-84bc-eb78bf950890" />
+
+### Position generator 
+PG = 95 публикаций     
+PG_upd = 146 публикаций      
+
+<img width="1369" height="826" alt="image" src="https://github.com/user-attachments/assets/037bb653-9970-4c03-9c1b-3c7a16bd9849" />
+    
+Здесь также вижу прирост по годам, первая статья - 1938 год. Но она как будто не относится к теме: 
+```
+PT J
+AU Travis, RC
+AF Travis, RC
+TI A manual pursuit-oscillator
+SO AMERICAN JOURNAL OF PSYCHOLOGY
+LA English
+DT Article
+C1 Western Reserve Univ, Cleveland, OH USA.
+C3 University System of Ohio; Case Western Reserve University
+CR Koerth W, 1922, PSYCHOL MONOGR, V31, P288, DOI 10.1037/h0093169
+   Miles WR, 1920, PSYCHOL REV, V27, P361, DOI 10.1037/h0073920
+   TRAVIS RC, 1936, J PSYCHOL, V3, P189
+   TRAVIS RC, IN PRESS J EXPER PSY
+NR 4
+TC 4
+Z9 4
+U1 0
+U2 0
+PU UNIV ILLINOIS PRESS
+PI CHAMPAIGN
+PA 1325 S OAK ST, CHAMPAIGN, IL 61820-6903 USA
+SN 0002-9556
+EI 1939-8298
+J9 AM J PSYCHOL
+JI Am. J. Psychol.
+PY 1938
+VL 51
+BP 406
+EP 408
+DI 10.2307/1415665
+PG 3
+WC Psychology, Multidisciplinary
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Psychology
+GA V01SY
+UT WOS:000200116800036
+DA 2026-08-26
+ER
+```
 
