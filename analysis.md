@@ -248,5 +248,6 @@ Average Degree = 7.51320026
 
 ### Экстракция сетей в таблицы 
 Для дальнейшей разметки и интерпретации полученные сети переводим в таблички с помощью [кода](https://github.com/Daria-Maltseva/useful/wiki#get-data-out-of-titles-file) в R. 
+Полученные 4 таблица загружены в [файл](https://docs.google.com/spreadsheets/d/1DDqZZhetuCBIBsnGRhWSlsjq5hFYdy0m5JZxFb90Q8k/edit?usp=sharing). 
  
 
