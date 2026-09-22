@@ -237,9 +237,13 @@ Average Degree = 7.51320026
 ```
 Сохраняем в `Гранты РНФ\2025 Грант 118\PROCESSING\ANALYSIS\NG`
 
-### SPC weights и Main Path 
-Проверяем сеть на наличие сильных компонентов размером 2+, не находим. 
-Далее рассчитываем Traversal weights и рассчитываем основной путь (SPC) - Standard Global Main Path. 
+### SPC weights и Main Path / Key Routes 
+Проверяем сеть на наличие сильных компонентов размером 2+, не находим.      
+Далее рассчитываем Traversal weights и рассчитываем основной путь (SPC) - Standard Global Main Path. Сохраняем файл сети в той же папке как `MP.net`.  
 <img width="1262" height="691" alt="MainPath" src="https://github.com/user-attachments/assets/c9b9b48c-f26a-423b-8746-c2773ff14cdc" />
+
+Также находим Key Routes (`KR.net`): 
+<img width="1262" height="691" alt="KR" src="https://github.com/user-attachments/assets/29ba7886-15b9-4323-b971-e52bf283243f" />
+
 
 
