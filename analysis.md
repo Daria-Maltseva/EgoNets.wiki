@@ -246,5 +246,7 @@ Average Degree = 7.51320026
 Также находим Key Routes (`KR.net`): 
 <img width="1262" height="691" alt="KR" src="https://github.com/user-attachments/assets/29ba7886-15b9-4323-b971-e52bf283243f" />
 
-
+### Экстракция сетей в таблицы 
+Для дальнейшей разметки и интерпретации полученные сети переводим в таблички с помощью [кода](https://github.com/Daria-Maltseva/useful/wiki#get-data-out-of-titles-file) в R. 
+ 
 
