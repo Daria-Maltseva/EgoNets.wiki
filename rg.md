@@ -1,7 +1,5 @@
 # RG 
 
-## 1st 
-
 ### Indeg 
 ```
 ==============================================================================
@@ -217,14 +215,14 @@ Frequency distribution of cluster values:
 <img width="1262" height="691" alt="MP_VanDer" src="https://github.com/user-attachments/assets/e48e9012-3d41-4223-803c-71f25558ae22" />
 
 ### Рефлексия 
-Проблема в том, что ключевая статья Van Der Gaag оказалась не включенной в финальный массив данных (после saturation search). Включена только вот эта работа: 
+Почему в основных путях нет ключевой работы Van Der Gaag (2005), которую мы добавили в финальный массив данных после saturation search?      
 
 Мы хотели отобрать такие работы: 
 * VANDER_G(2005)27:1 - Van Der Gaag, M., & Snijders, T. A. (2005). The Resource Generator: social capital quantification with concrete items. Social networks, 27(1), 1-29. 
 * VANDER_G(2008):29 - Van der Gaag, M., & Webber, M. (2008). Measurement of individual social capital: Questions, instruments, and measures. In Social capital and health (pp. 29-49). New York, NY: Springer New York. 
 * VANDER_G(2004):199 - Van der Gaag, M., & Snijders, T. (2004). Proposals for the measurement of social capital. In H. Flap & B. Völker (Eds.), Creation and returns of social capital (pp. 199–218). Routledge.
 
-Добавили эту (две другие были главами); но она почему-то идет как статья без полного описания. 
+Добавили эту (две другие были главами):  
 ```
 PT J
 AU Van Der Gaag, M
@@ -339,6 +337,66 @@ UT WOS:000227500500001
 DA 2026-08-22
 ER
 ```
+Эта статья с полным описанием была записана как VANDERGA_M(2005)27:1; по CR полю было создано ее название VANDER_G(2005)27:1. Поэтому в таблице самых цитируемых работ она указана как работа без полного описания. Но эта работа не содержит входящих цитирований, даже после shrinking сети (по VANDERGA_M(2005)27:1) количество входящих цитирований = 46 (как в VANDER_G(2005)27:1).      
+
+Была гипотеза, что WEBBER_M(2007)65:481 цитирует эту статью (но это не проявилось в картинке), но нет, вот описание этой статьи, там нет Van Der Gaag: 
+```
+Работа WEBBER_M(2007)65:481 (нет Van Der Gaag): 
+
+
+CR [Anonymous], 1969, SOCIOLOGICAL THEORY
+   [Anonymous], 1947, PSYCHOL MONOGRAPHS
+   BARTKO, JJ, 1966, PSYCHOL REP, V19, P3, DOI 10.2466/pr0.1966.19.1.3
+   BELLE D, 1987, GENDER STRESS, P27
+   Berkman, L.F., 2000, SOC EPIDEMIOL, V1, P137, DOI DOI 10.1093/OSO/9780195083316.001.0001
+   BOREHAM R, 2002, SOCIAL CAPITAL HLTH
+   Bourdieu, P., 1986, CULTURAL THEORY ANTH, P241
+   Cattell, V, 2001, SOC SCI MED, V52, P1501, DOI 10.1016/S0277-9536(00)00259-8
+   COHEN, J, 1960, EDUC PSYCHOL MEAS, V20, P37, DOI 10.1177/001316446002000104
+   COHEN, S, 1985, PSYCHOL BULL, V98, P310, DOI 10.1037/0033-2909.98.2.310
+   COLEMAN, JS, 1988, AM J SOCIOL, V94, PS95, DOI 10.1086/228943
+   Coleman, M, 2003, J HUM RESOUR, V38, P701, DOI 10.2307/1558773
+   Collins, D, 2003, QUAL LIFE RES, V12, P229, DOI 10.1023/A:1023254226592
+   Cooper, H., 1999, INFLUENCE SOCIAL SUP
+   Coyne, IT, 1997, J ADV NURS, V26, P623, DOI 10.1046/j.1365-2648.1997.t01-25-00999.x
+   DALGARD, OS, 1995, BRIT J PSYCHIAT, V166, P29, DOI 10.1192/bjp.166.1.29
+   De Silva, MJ, 2005, J EPIDEMIOL COMMUN H, V59, P619, DOI 10.1136/jech.2004.029678
+   Drukker, M, 2003, SOC SCI MED, V57, P825, DOI 10.1016/S0277-9536(02)00453-7
+   Flap, H., 1999, TOCQUEVILLE REV, V20, P5, DOI 10.3138/ttr.20.1.5
+   Fowler, FJ, 1999, MED CARE, V37, PMS41, DOI 10.1097/00005650-199903001-00005
+   Glover, S., 1998, Family Matters, P11
+   Goldberg, D. P., 1988, USERS GUIDE GENERAL
+   HENDERSON, S, 1981, BRIT J PSYCHIAT, V138, P391, DOI 10.1192/bjp.138.5.391
+   JONES, J, 1995, BRIT MED J, V311, P376, DOI 10.1136/bmj.311.7001.376
+   Kadushin, C, 2004, SOC NETWORKS, V26, P75, DOI 10.1016/j.socnet.2004.01.009
+   LANDIS, JR, 1977, BIOMETRICS, V33, P159, DOI 10.2307/2529310
+   LEVENSON, H, 1973, J CONSULT CLIN PSYCH, V41, P397, DOI 10.1037/h0035357
+   LIN, N, 1986, SOC NETWORKS, V8, P365, DOI 10.1016/0378-8733(86)90003-1
+   Lin, N, 1999, J HEALTH SOC BEHAV, V40, P344, DOI 10.2307/2676330
+   Lin, N, 1999, ANNU REV SOCIOL, V25, P467, DOI 10.1146/annurev.soc.25.1.467
+   Lin, Nan., 2001, SOCIAL CAPITAL, DOI DOI 10.4324/9781315129457-3
+   Lin, Nan., 1999, HDB STUDY MENTAL HLT, P241
+   Lin, Nan., 1982, Social Structure and Network Analysis, P131
+   Lin, Nan., 2001, Social captial: A theory of social captial structure and action
+   MCCALLISTER, L, 1978, SOCIOL METHOD RES, V7, P131, DOI 10.1177/004912417800700202
+   McKenzie, K, 2002, BRIT J PSYCHIAT, V181, P280, DOI 10.1192/bjp.181.4.280
+   Mokken, R.J., 1997, Handbook of modern item response theory, P351, DOI 10.1007/978-1-4757-2691-6
+   Molenaar, IW., 2000, USERS MANUAL MSP5 WI
+   NORRIS, FH, 1984, J HEALTH SOC BEHAV, V25, P424, DOI 10.2307/2136380
+   *OFF NAT STAT, 2003, CENS 2001 NAT REP EN
+   Office of National Statistics, 2000, STAND OCC CLASS 2000
+   Patton, M.Q., 2002, QUALITATIVE RES EVAL, V3rd
+   Putnam, Robert., 1993, MAKING DEMOCRACY WOR, DOI DOI 10.2307/J.CTT7S8R7
+   *QSR INT, 2002, QSR NVIVO
+   Qureshi, H., 2004, INT J SOC RES METHOD, V7, P273
+   Rosenheck, R, 2001, HEALTH SERV RES, V36, P691
+   SCOTT, EA, 1991, J PUBLIC HEALTH MED, V13, P35, DOI 10.1093/oxfordjournals.pubmed.a042575
+   Silverman, WK, 2001, J AM ACAD CHILD PSY, V40, P937, DOI 10.1097/00004583-200108000-00016
+   Webber, M, 2004, BRIT J PSYCHIAT, V184, P185, DOI 10.1192/bjp.184.2.185-b
+   Wu, AW, 1997, QUAL LIFE RES, V6, P3, DOI 10.1023/A:1026471020698
+   Ziersch, AM, 2005, SOC SCI MED, V61, P2119, DOI 10.1016/j.socscimed.2005.01.015
+```
+ 
 
 
 
