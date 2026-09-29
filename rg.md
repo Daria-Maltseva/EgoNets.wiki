@@ -396,7 +396,9 @@ CR [Anonymous], 1969, SOCIOLOGICAL THEORY
    Wu, AW, 1997, QUAL LIFE RES, V6, P3, DOI 10.1023/A:1026471020698
    Ziersch, AM, 2005, SOC SCI MED, V61, P2119, DOI 10.1016/j.socscimed.2005.01.015
 ```
- 
+Но зато после объединения узлов появился тот самый доп. уровень в ключевых путях, который мы хотели! 
+<img width="1262" height="691" alt="KR_upd" src="https://github.com/user-attachments/assets/73b34245-ae96-496c-8230-1a2822903a62" />
+
 
 
 
