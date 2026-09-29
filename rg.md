@@ -1,7 +1,8 @@
 # RG 
 
-Indeg 
+## 1st 
 
+### Indeg 
 ==============================================================================
 11. Input Degree of N55 (3252)
 ==============================================================================
@@ -66,10 +67,10 @@ Highest values:
         51       533                      5.0000   WEBBER_M(2005):90
 --------------------------------------------------------
 Sum (all values):                      3817.0000
+```
 
-
-Outdegree: 
-
+### Outdegree: 
+```
 12. Output Degree of N55 (3252)
 ==============================================================================
 Dimension: 3252
@@ -132,10 +133,10 @@ Highest values:
         50      1829                     42.0000   SOUTO_E(2021)9:657700
 --------------------------------------------------------
 Sum (all values):                      3817.0000
+```
 
-
-Cite B
-
+## Cite Bounded 
+```
 ==============================================================================
 74. Binarized C69 [2-*] (3252)
 ==============================================================================
@@ -151,9 +152,9 @@ Frequency distribution of cluster values:
          1       346   10.6396      3252  100.0000 [ANONYMO(1947):
  ----------------------------------------------------------------
        Sum      3252  100.0000
-
-
-
+```
+DC 
+```
 75. C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\Гранты РНФ\2025 Грант 118\DATA\ДАННЫЕ\4_Full dataset\RG\Networks_RG_full\DC.clu (3252)
 ==============================================================================
 Dimension: 3252
@@ -168,7 +169,9 @@ Frequency distribution of cluster values:
          1        73    2.2448      3252  100.0000 VANDERGA_M(2005)27:1
  ----------------------------------------------------------------
        Sum      3252  100.0000
-       
+```
+max of 2 partitions: 
+```    
  76. Max of C75 and C74 (3252)
  ==============================================================================
  Dimension: 3252
@@ -183,8 +186,9 @@ Frequency distribution of cluster values:
           1       402   12.3616      3252  100.0000 [ANONYMO(1947):
   ----------------------------------------------------------------
         Sum      3252  100.0000
-
-
+```
+Удаляем анонимов: 
+```
 78. Vertex Labels Matching Regular Expression "ANON" in N59 (402)
 ==============================================================================
 Dimension: 402
@@ -199,6 +203,141 @@ Frequency distribution of cluster values:
          1        12    2.9851       402  100.0000 [ANONYMO(1947):
  ----------------------------------------------------------------
        Sum       402  100.0000
+```
+
+### Main path 
+<img width="1262" height="691" alt="MP" src="https://github.com/user-attachments/assets/e00b7e46-3c19-4ac6-9cdb-c4ee551f77ca" />
+
+### Key Routes 
+<img width="1262" height="691" alt="KR" src="https://github.com/user-attachments/assets/58b262c2-32a2-438c-8986-2ea9fd3bafb0" />
+
+### Main path through 
+
+<img width="1262" height="691" alt="MP_VanDer" src="https://github.com/user-attachments/assets/e48e9012-3d41-4223-803c-71f25558ae22" />
+
+### Рефлексия 
+Проблема в том, что ключевая статья Van Der Gaag оказалась не включенной в финальный массив данных (после saturation search). Включена только вот эта работа: 
+
+Мы хотели отобрать такие работы: 
+* VANDER_G(2005)27:1 - Van Der Gaag, M., & Snijders, T. A. (2005). The Resource Generator: social capital quantification with concrete items. Social networks, 27(1), 1-29. 
+* VANDER_G(2008):29 - Van der Gaag, M., & Webber, M. (2008). Measurement of individual social capital: Questions, instruments, and measures. In Social capital and health (pp. 29-49). New York, NY: Springer New York. 
+* VANDER_G(2004):199 - Van der Gaag, M., & Snijders, T. (2004). Proposals for the measurement of social capital. In H. Flap & B. Völker (Eds.), Creation and returns of social capital (pp. 199–218). Routledge.
+
+Добавили эту (две другие были главами); но она почему-то идет как статья без полного описания. 
+```
+PT J
+AU Van Der Gaag, M
+   Snijders, TAB
+AF Van Der Gaag, M
+   Snijders, TAB
+TI The Resource Generator: social capital quantification with concrete
+SO SOCIAL NETWORKS
+LA English
+DT Article; Proceedings Paper
+CT 22nd Sunbelt International Social Networks Conference
+CY FEB 13-17, 2003
+CL New Orleans, LA
+DE social capital; measurement; latent trait; scale construction
+ID NETWORKS
+AB In research on the social capital of individuals, there has been little standardisation of measurement instruments, and more emphasis on measuring social relationships than on social resources. In this paper, we propose two innovations. First, a new measurement method: the Resource Generator; an instrument with concretely worded items covering 'general' social capital in a population, which combines advantages of earlier techniques. Construction, use, and first empirical findings are discussed for a representative sample (N = 1004) of the Dutch population in 1999-2000. Second, we propose to investigate social capital by latent trait analysis, and we identify four separately accessed portions of social capital: prestige and education related social capital, political and financial skills social capital, personal skills social capital, and personal support social capital. This underlines that social capital measurement needs multiple measures, and cannot be reduced to one total measure of indirectly 'owned' resources. Constructing a theory-based Resource Generator is a challenge for different contexts of use, but also retrieves meaningful information when investigating the productivity and goal specificity of social capital. (C) 2004 Elsevier B.V. All rights reserved.
+C1 Univ Groningen, ICS, NL-9712 TG Groningen, Netherlands; Free Univ Amsterdam, ICS, Amsterdam, Netherlands
+C3 University of Groningen; Vrije Universiteit Amsterdam
+RP Snijders, TAB (corresponding author), Univ Groningen, ICS, Grote Rozenstr 31, NL-9712 TG Groningen, Netherlands.
+EM t.a.b.snijders@ppsw.rug.nl
+RI Snijders, Tom/F-2896-2012
+OI Snijders, Tom/0000-0003-3157-4157
+CR [Anonymous], 1947, PSYCHOL MONOGRAPHS
+   Bakker, B., 1997, Soc. Wet., V40, P1
+   BARTHOLOMEW DJ, 2002, ANAL INTERPRETATION
+   BOOMSMA A, 2001, ESSAYS ITEM RESPONSE
+   Bourdieu, Pierre., 1980, ACTES RECH SCI SOC, V31, P2, DOI DOI 10.3406/ARSS.1979.2654
+   BOXMAN, EAW, 1991, SOC NETWORKS, V13, P51, DOI 10.1016/0378-8733(91)90013-J
+   BOXMAN EAW, 1992, THESIS U UTRECHT AMS
+   BURT, RS, 1992, EVAL PROGRAM PLANN, V15, P303, DOI 10.1016/0149-7189(92)90095-C
+   BURT RS, 1992, STRUCTURAL HOLES SOC
+   CAMPBELL, KE, 1991, SOC NETWORKS, V13, P203, DOI 10.1016/0378-8733(91)90006-F
+   COOMBS CH, 1964, THEORY DATA, P80
+   DIGMAN, JM, 1990, ANNU REV PSYCHOL, V41, P417, DOI 10.1146/annurev.ps.41.020190.002221
+   Erickson, BH, 1996, AM J SOCIOL, V102, P217, DOI 10.1086/230912
+   FELLING A, 1991, PRIMAIRE RELATIES SO
+   Ferrand, A., 1998, La sexualite aux temps du sida, P255
+   FISCHER, CS, 1982, SOC NETWORKS, V3, P287, DOI 10.1016/0378-8733(82)90004-1
+   Flap, H., 2001, SOCIAL CAPITAL, P159, DOI DOI 10.4324/9781315129457-7
+   FLAP H, 1976, GEDRAG STRUCTUUR REL
+   Flap, H., 1999, TOCQUEVILLE REV, V20, P5, DOI 10.3138/ttr.20.1.5
+   Flap, H.D., 1991, Comparative Sociology of Family, Health and Education, V20, P6179
+   FLAP, HD, 1986, NETH J SOC SCI, V22, P145
+   GHISELLI EE, 1981, MEASUREMENT THEORY B
+   GRANOVETTER M, 1974, GETTING JOB
+   GRANOVETTER, MS, 1973, AM J SOCIOL, V78, P1360, DOI 10.1086/225469
+   HOLLINGER F, 1990, EUROPEAN SOCIOLOGICL, V62, P103
+   HOMANS GC, 1950, HUMAN GROUP
+   Lazarsfeld, PaulF., 1954, FREEDOM CONTROL MODE
+   LAZARSFELD PF, 1968, LATENT STRUCTURE ANA
+   LIN, N, 1986, SOC NETWORKS, V8, P365, DOI 10.1016/0378-8733(86)90003-1
+   Lin, N, 1999, ANNU REV SOCIOL, V25, P467, DOI 10.1146/annurev.soc.25.1.467
+   LIN N, 2001, SOCIAL CAPITAL THEOR
+   Lin, N., 2001, Social capital: A theory of social structure and action, DOI 10.4324/9781315129457-1
+   Lin, Nan., 2001, SOCIAL CAPITAL, DOI DOI 10.4324/9781315129457-3
+   Lin, Nan., 1982, Social Structure and Network Analysis, P131
+   Lindenberg, S., 1986, Paradoxical Effects of Social Behavior, P297, DOI DOI 10.1007/978-3-642-95874-8_21
+   MARSDEN, PV, 1990, ANNU REV SOCIOL, V16, P435, DOI 10.1146/annurev.so.16.080190.002251
+   MARSDEN, PV, 1987, AM SOCIOL REV, V52, P122, DOI 10.2307/2095397
+   MCCALLISTER, L, 1978, SOCIOL METHOD RES, V7, P131, DOI 10.1177/004912417800700202
+   McPherson, M, 2001, ANNU REV SOCIOL, V27, P415, DOI 10.1146/annurev.soc.27.1.415
+   Moerbeek, HHS, 2003, SOC NETWORKS, V25, P67, DOI 10.1016/S0378-8733(02)00037-0
+   Mokken, R.J., 1996, Handbook of modern item response theory, P351
+   MOLENAAR I, 2000, USERS MANUAL MSP5 WI
+   NEGRON R, 2003, 23 SUNB INT SOC NETW
+   Ormel, J, 1997, SOC SCI MED, V45, P1051, DOI 10.1016/S0277-9536(97)00032-4
+   POST WJ, 2001, ESSAYS ITEM RESPONSE, P389
+   SIJTSMA K, 2002, INTRO NONPARAMETRIC
+   Snijders, Tom A. B, 1999, REV TOCQUEVILLE, VXX, P27, DOI DOI 10.3138/TTR.20.1.27
+   THOMESE F, 1998, THESIS U AMSTERDAM
+   TIJHUIS M, 1994, THESIS NIVEL UTRECHT
+   Van der Gaag, M.P.J., 2004, Creation and Returns of Social Capital: A New Research Program, P199
+   VANBRUGGEN A, 2001, THESIS U GRONINGEN A
+   VANBUSSCHBACH J, 1996, THESIS U GRONINGEN A
+   VANDEBUNT G, 1999, THESIS U GRONINGEN A
+   VANDERLINDEN WJ, 1997, HDB MODERN ITEM RESP
+   VANDERPOEL M, 1993, THESIS LISSE
+   VANSCHUUR, WH, 1994, APPL PSYCH MEAS, V18, P97, DOI 10.1177/014662169401800201
+   VODOSEK M, 2003, 23 SUNB ITN SOC NETW
+   VР“В¶lker, B, 1999, ACTA SOCIOL, V42, P17, DOI 10.1177/000169939904200102
+   Volker, B, 1997, EUR SOCIOL REV, V13, P241, DOI 10.1093/oxfordjournals.esr.a018217
+   VOLKER B, 2004, CREATION RETURNS SOC, P172
+   VOLKER B, 2001, RATION SOC, V13, P401
+   VOLKER B, 2001, TIJDSCHRIFT SOCIOLOG, V4, P337
+NR 62
+TC 369
+Z9 484
+U1 2
+U2 91
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 0378-8733
+EI 1879-2111
+J9 SOC NETWORKS
+JI Soc. Networks
+PD JAN 2005
+PY 2005
+VL 27
+IS 1
+BP 1
+EP 29
+DI 10.1016/j.socnet.2004.10.001
+PG 29
+WC Anthropology; Sociology
+WE Social Science Citation Index (SSCI); Conference Proceedings Citation Index - Social Science & Humanities (CPCI-SSH)
+SC Anthropology; Sociology
+TO Social Sciences (6); Political Science (6.27); Social Capital (6.27.1821)
+D3 2005-01-01
+GA 904LV
+UT WOS:000227500500001
+DA 2026-08-22
+ER
+```
 
 
 
