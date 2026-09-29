@@ -175,4 +175,4 @@ Max of 2 partitions
 <img width="1262" height="691" alt="PG_MP" src="https://github.com/user-attachments/assets/83b1abf3-b66b-438c-a651-13ed86b0ad84" />
 
 ## Key Routes   
-<img width="1262" height="691" alt="PG_KR" src="https://github.com/user-attachments/assets/29872391-458e-4ad2-9152-df089ac4838e" />
+<img width="1262" height="691" alt="PG_KR" src="https://github.com/user-attachments/assets/33c55b99-65a5-498e-9ee9-c0a9061d75b6" />
