@@ -214,7 +214,7 @@ Frequency distribution of cluster values:
 
 <img width="1262" height="691" alt="MP_VanDer" src="https://github.com/user-attachments/assets/e48e9012-3d41-4223-803c-71f25558ae22" />
 
-### Рефлексия 
+### Discussion
 Почему в основных путях нет ключевой работы Van Der Gaag (2005), которую мы добавили в финальный массив данных после saturation search?      
 
 Мы хотели отобрать такие работы: 
