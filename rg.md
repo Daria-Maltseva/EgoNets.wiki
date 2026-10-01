@@ -338,12 +338,16 @@ DA 2026-08-22
 ER
 ```
 Эта статья с полным описанием была записана как VANDERGA_M(2005)27:1; по CR полю было создано ее название VANDER_G(2005)27:1. Поэтому в таблице самых цитируемых работ она указана как работа без полного описания. Но эта работа не содержит входящих цитирований, даже после shrinking сети (по VANDERGA_M(2005)27:1) количество входящих цитирований = 46 (как в VANDER_G(2005)27:1).      
+```
+Shrinking: 
+CiteB (390 nodes) 
+Partition - Constant [0] partition - вручную меняем кластеры для узлов 24 и 44 (предварительно нашли номера через Info - Vertex Label -> Vertex Number
+Operations - Network + Partition - Shrink Network 
+```
 
-Была гипотеза, что WEBBER_M(2007)65:481 цитирует эту статью (но это не проявилось в картинке), но нет, вот описание этой статьи, там нет Van Der Gaag: 
+Гипотеза, что WEBBER_M(2007)65:481 цитирует эту статью (но это не проявилось в картинке), но вот описание этой статьи, там нет Van Der Gaag: 
 ```
 Работа WEBBER_M(2007)65:481 (нет Van Der Gaag): 
-
-
 CR [Anonymous], 1969, SOCIOLOGICAL THEORY
    [Anonymous], 1947, PSYCHOL MONOGRAPHS
    BARTKO, JJ, 1966, PSYCHOL REP, V19, P3, DOI 10.2466/pr0.1966.19.1.3
@@ -398,6 +402,32 @@ CR [Anonymous], 1969, SOCIOLOGICAL THEORY
 ```
 Но зато после объединения узлов появился тот самый доп. уровень в ключевых путях, который мы хотели! 
 <img width="1262" height="691" alt="KR_upd" src="https://github.com/user-attachments/assets/73b34245-ae96-496c-8230-1a2822903a62" />
+
+Но все же если смотреть на [эту статью](https://www.sciencedirect.com/science/article/abs/pii/S0277953607001578), то M. Van der Gaag et al.
+[The resource generator: Social capital quantification with concrete items](https://www.sciencedirect.com/science/article/pii/S0378873304000607)
+Social Networks(2005) там есть. Значит, проблема с метаданными - почему-то несколько ссылок не оказалось в CR: 
+```
+1. Snijders, T. A. B. (1999). Prologue to the measurement of social capital. La Revue Tocqueville, XX(1), 27–44.
+2. Van de Ven, A., & Delbecq, A. (1972). The nominal group as a research instrument for exploratory health studies. American Journal of Public Health, 62, 337–342.
+3. Van der Gaag, M., & Snijders, T. A. B. (2005). The resource generator: Social capital quantification with concrete items. Social Networks, 27(1), 1–29.
+4. Wethington, E., & Kessler, R. C. (1986). Perceived support, received support and adjustment to stressful life events. Journal of Health and Social Behavior, 27, 78–89.
+```
+Временное решение - добавить #VANDERGA_M(2005)27:1 (объединенная работа) в цитирование к WEBBER_M(2007)65:481. Номер 1 и 45. Для этого: 
+```
+RG_CiteB 
+Shrinking 
+save as RG_CiteB_upd
+вручную  добавляю связь 45 1 1 
+save
+```
+UPD Main Path 
+<img width="1262" height="691" alt="MP_upd(WV)" src="https://github.com/user-attachments/assets/932c3a17-2675-4321-b985-bde674a34d36" />
+
+UPD Key Routes:  
+<img width="1262" height="691" alt="KR_upd(WV)" src="https://github.com/user-attachments/assets/fe0cf2fd-5fc4-40b2-97ae-75cc441fa6da" />
+
+Сохраняю с окончанием `_upd(WV)`. 
+
 
 
 
