@@ -250,4 +250,54 @@ Average Degree = 7.51320026
 Для дальнейшей разметки и интерпретации полученные сети переводим в таблички с помощью [кода](https://github.com/Daria-Maltseva/useful/wiki#get-data-out-of-titles-file) в R. 
 Полученные 4 таблица загружены в [файл](https://docs.google.com/spreadsheets/d/1DDqZZhetuCBIBsnGRhWSlsjq5hFYdy0m5JZxFb90Q8k/edit?usp=sharing). 
  
+## Discussion 
+Здесь появился вопрос о том, почему в путях нет работы BURT_R(1984)6:293 (Burt, R.S. (1984). Network items and the General Social Survey. Social Networks, 6, 293–339), почему они начинаются с MARSDEN_P(1987)52:122 (Marsden, P. V. (1987). Core discussion networks of Americans. American sociological review, 122-131). Работа Бёрта у нас идет с полным библиографическим описанием. 
+Найдем эти работы в файле с данными и проверим, есть ли в метаданных работы Марсдена ссылка на работу Бёрта. Эта ссылка есть:
+```
+BURT, RS, 1984, SOC NETWORKS, V6, P293, DOI 10.1016/0378-8733(84)90007-8
+```
+Теперь проверим в файле сети, предварительно найдем номера узлов для этих работ. 
+BURT_R(1984)6:293 - 7 (8 - в полной сети Cite Simplification)     
+MARSDEN_P(1987)52:122 - 20 (25)     
+Видим, что у Марсдена нет ссылки на Берта (нет ссылки от 20 к 7):      
+<img width="1920" height="956" alt="image" src="https://github.com/user-attachments/assets/f86429a3-438a-430a-a169-961a07a7b638" />     
 
+Если смотреть на полную сеть, то получается так.      
+Это описание в файле: 
+```
+   Burt, R.S., 1983, Applied network analysis, P176
+   Burt, R., 1983, APPL NETWORK ANAL ME, V1st
+   Burt, R.S., 1985, CONNECTIONS, V8, P119
+   BURT, RS, 1984, SOC NETWORKS, V6, P293, DOI 10.1016/0378-8733(84)90007-8
+   BURT RS, 1986, UNPUB STRANGERS FRIE
+   BURT RS, 1985, OCT WORKSH SURV NETW
+```
+Это то, как эти узлы назвались после работы программы WoS2Pajek: 
+<img width="1920" height="163" alt="image" src="https://github.com/user-attachments/assets/194e8474-7e2f-4a34-be82-dcc47b841649" />
+Здесь как раз 6 работ Burt, но работа 1984 года (BURT_R(1984)6:293) видимо получила название BURT(0). В результате эти узлы никак не связаны. Хотя такие Бёрты и есть в цитированиях Марсдена в сокращенной сети (то есть она выдержала условие больше 1 цитирования; вряд ли так закодировалась статья с полным описанием): 
+<img width="1920" height="500" alt="image" src="https://github.com/user-attachments/assets/766ff929-3ff9-49fb-b2d0-ad50aedcdebf" />
+
+Также есть проблемы (Антон):  
+* Wellman 1979 - Wellman, B. (1979). The community question: The intimate networks of East Yorkers. American journal of Sociology, 84(5), 1201-1231. = WELLMAN, B, 1979, AM J SOCIOL, V84, P1201, DOI 10.1086/226906 (не включали, т.к. категория NG_empiric; эта работа есть в цитируемых, но она не цитирует) 
+Wellman точно процитирован в работе Burt (видим это в метаданных), но указан неправильно: 
+
+```
+<img width="1920" height="115" alt="image" src="https://github.com/user-attachments/assets/1135f3de-d161-41b3-bf1f-157871c71b23" />
+
+* McCallister & Fischer 1978 - McCallister, L., & Fischer, C. S. (1978). A procedure for surveying personal networks. Sociological Methods & Research, 7(2), 131-148. (должны были включить, т.к. категория NG_methodology) = MCCALLISTER L, 1978, SOCIOL METHOD RES, V7, P131, DOI 10.1177/004912417800700202          
+288. MCCALLIS_L(1978)7:131 (в полной сети)          
+
+По McCallister - не нашла, кто должен был его цитировать из ранних работ (не Марсден, не Берт).   
+
+Решение: добавить связи вручную там, где они действительно потерялись: 
+* MARSDEN_P(1987)52:122 (20) - BURT_R(1984)6:293 (7) 
+* BURT_R(1984)6:293 (7) - WELLMAN_B(1979)84:1201 (37)  
+(на сети CiteB) 
+
+После добавления связей получается так:    
+Main path:     
+<img width="1280" height="709" alt="MP_upd" src="https://github.com/user-attachments/assets/44cd1198-5426-41f3-90c7-d91ef3a6c7e7" />
+Key Routes:    
+<img width="1262" height="691" alt="KR_upd" src="https://github.com/user-attachments/assets/46f02a5e-298e-45e0-a543-a378bf4d65a0" />
+
+ 
