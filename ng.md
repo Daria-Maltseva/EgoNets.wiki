@@ -281,7 +281,6 @@ MARSDEN_P(1987)52:122 - 20 (25)
 * Wellman 1979 - Wellman, B. (1979). The community question: The intimate networks of East Yorkers. American journal of Sociology, 84(5), 1201-1231. = WELLMAN, B, 1979, AM J SOCIOL, V84, P1201, DOI 10.1086/226906 (не включали, т.к. категория NG_empiric; эта работа есть в цитируемых, но она не цитирует) 
 Wellman точно процитирован в работе Burt (видим это в метаданных), но указан неправильно: 
 
-```
 <img width="1920" height="115" alt="image" src="https://github.com/user-attachments/assets/1135f3de-d161-41b3-bf1f-157871c71b23" />
 
 * McCallister & Fischer 1978 - McCallister, L., & Fischer, C. S. (1978). A procedure for surveying personal networks. Sociological Methods & Research, 7(2), 131-148. (должны были включить, т.к. категория NG_methodology) = MCCALLISTER L, 1978, SOCIOL METHOD RES, V7, P131, DOI 10.1177/004912417800700202          
