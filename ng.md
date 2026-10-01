@@ -286,13 +286,14 @@ Wellman точно процитирован в работе Burt (видим э�
 * McCallister & Fischer 1978 - McCallister, L., & Fischer, C. S. (1978). A procedure for surveying personal networks. Sociological Methods & Research, 7(2), 131-148. (должны были включить, т.к. категория NG_methodology) = MCCALLISTER L, 1978, SOCIOL METHOD RES, V7, P131, DOI 10.1177/004912417800700202          
 288. MCCALLIS_L(1978)7:131 (в полной сети)          
 
-По McCallister - не нашла, кто должен был его цитировать из ранних работ (не Марсден, не Берт).   
+**По McCallister - не нашла, кто должен был его цитировать из ранних работ (не Марсден, не Берт).   **
 
 Решение: добавить связи вручную там, где они действительно потерялись: 
 * MARSDEN_P(1987)52:122 (20) - BURT_R(1984)6:293 (7) 
 * BURT_R(1984)6:293 (7) - WELLMAN_B(1979)84:1201 (37)  
 (на сети CiteB) 
 
+### Updated results 
 После добавления связей получается так:    
 Main path:     
 <img width="1280" height="709" alt="MP_upd" src="https://github.com/user-attachments/assets/44cd1198-5426-41f3-90c7-d91ef3a6c7e7" />
