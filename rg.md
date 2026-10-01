@@ -420,6 +420,7 @@ save as RG_CiteB_upd
 вручную  добавляю связь 45 1 1 
 save
 ```
+### Updated results 
 UPD Main Path 
 <img width="1262" height="691" alt="MP_upd(WV)" src="https://github.com/user-attachments/assets/932c3a17-2675-4321-b985-bde674a34d36" />
 
