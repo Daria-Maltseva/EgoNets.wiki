@@ -174,7 +174,7 @@ Density1 [loops allowed]    = 0.04136937
 Density2 [no loops allowed] = 0.04140239
 Average Degree = 51.87719298
 ```
-* Remove lines with values lower then... 10: 
+* Remove lines with values lower than 10: 
 <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/6175cdb7-0467-486b-ab75-881d9b155099" />
 
 * Islands 
