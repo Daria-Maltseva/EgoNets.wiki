@@ -1,3 +1,6 @@
+# Year 
+[[Publication year|yearpub]]
+
 # Citation networks 
 
 Логика анализа по сетям цитирований: 
