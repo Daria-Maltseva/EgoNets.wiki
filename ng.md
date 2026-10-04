@@ -295,9 +295,9 @@ Wellman точно процитирован в работе Burt (видим э�
 
 ### Updated results 
 После добавления связей получается так:    
-Main path:     
+Main path (32 nodes):     
 <img width="1280" height="709" alt="MP_upd" src="https://github.com/user-attachments/assets/44cd1198-5426-41f3-90c7-d91ef3a6c7e7" />
-Key Routes:    
+Key Routes (42 nodes):    
 <img width="1262" height="691" alt="KR_upd" src="https://github.com/user-attachments/assets/46f02a5e-298e-45e0-a543-a378bf4d65a0" />
 
  
