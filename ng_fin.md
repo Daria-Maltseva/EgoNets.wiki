@@ -322,10 +322,12 @@ Average Degree = 7.55699482
 MARSDEN_P(1987)52:122 (20) - BURT_R(1984)6:293 (7)
 BURT_R(1984)6:293 (7) - WELLMAN_B(1979)84:1201 (37)
 ```
-Добавляем их в сеть вручную. После открываем сеть в Pajek, снова рассчитываем SPC weights и Main Path. Получатся сеть из 32 узлов. 
-C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\Гранты РНФ\2025 Грант 118\PROCESSING\ANALYSIS\NG\Cleaned
+Добавляем их в сеть вручную. 
+### Main Path (32 узла)
+После открываем сеть в Pajek, снова рассчитываем SPC weights и Main Path. Получатся сеть из 32 узлов. 
+<img width="1262" height="691" alt="MP" src="https://github.com/user-attachments/assets/67b16be9-db51-4de1-9a79-b53a86a9c93e" />
 
-Key Routes (42 узла):
+### Key Routes (42 узла)
 <img width="1262" height="691" alt="KR" src="https://github.com/user-attachments/assets/ef821f71-9b9f-499d-a90f-97edfd10ce46" />
 
 Получились те же самые результаты, значит не надо переделывать красивые картинки. 
