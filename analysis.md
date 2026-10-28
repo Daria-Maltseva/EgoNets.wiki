@@ -9,7 +9,7 @@
 * Поиск основного пути (Main path) 
 * Поиск ключевых путей (Key Routes) 
 
-Предварительный анализ: 
+Предварительный анализ:     
 [[Network generators|ng]]    
 [[Position generators|pg]]    
 [[Resource generators|rg]]      
