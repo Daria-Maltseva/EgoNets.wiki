@@ -1,4 +1,108 @@
 # Поисковые запросы 
+Ниже описан финальный вариант по сбору и обработки данных (6), а дальше идет описание по тому, как развивалась наша мысль (1-5). 
+
+## Итерация 6. Почищенный полный финальный набор 
+
+Уже на этапе анализа выяснилось, что в каждом из трех наборов данных содержатся нерелевантные публикации из других областей, где также встречаются наши ключевые слова. В связи с этим было принято решение почистить датасеты и построить сетевые файлы заново. 
+
+| Файл | До удаления | Удалено | После удаления |
+|---|---:|---:|---:|
+| NG | 237 | 9 | 228 |
+| PG | 102 | 13 | 89 |
+| RG | 73 | 13 | 60 |
+| **Итого** | **412** | **35** | **377** |
+
+### NG 
+
+```
+started: Tue Oct 27 17:10:24 2026
+
+100 : MATOUS_P(2010)22:133  -  2026-10-27 17:10:28.947000
+200 : GAUSMAN_J(2021)11:bmjopen-2020-047615  -  2026-10-27 17:10:33.427000
+228 : HAMMER_M(1984)6:341  -  2026-10-27 17:10:34.287000
+>>> End of processing of WoS file
+number of works      =  8773
+number of authors    =  5880
+number of journals   =  1768
+number of keywords   =  1205
+number of records    =  228
+number of duplicates =  0
+clean WoS data  : clean.WoS
+works + titles  : titles.csv
+works index file: vtxIndex.txt
+```
+```
+*** FILES:
+year of publication partition: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/5_Cleaned full dataset/NG_cleaned\Year.clu
+described / cited only partition: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/5_Cleaned full dataset/NG_cleaned\DC.clu
+number of pages vector: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/5_Cleaned full dataset/NG_cleaned\NP.vec
+citation network: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/5_Cleaned full dataset/NG_cleaned\Cite.net
+works X journals network: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/5_Cleaned full dataset/NG_cleaned\WJ.net
+works X keywords network: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/5_Cleaned full dataset/NG_cleaned\WK.net
+works X authors  network: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/5_Cleaned full dataset/NG_cleaned\WA.net
+finished: Tue Oct 27 17:10:35 2026
+time used:  0:00:11.005000
+```
+### PG 
+  
+```
+started: Tue Oct 27 17:13:59 2026
+  
+  89 : MCDONALD_S(2009)56:385  -  2026-10-27 17:14:05.871000
+  >>> End of processing of WoS file
+  number of works      =  3658
+  number of authors    =  2492
+  number of journals   =  816
+  number of keywords   =  591
+  number of records    =  89
+  number of duplicates =  0
+  clean WoS data  : clean.WoS
+  works + titles  : titles.csv
+  works index file: vtxIndex.txt
+```
+```  
+  *** FILES:
+  year of publication partition: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/5_Cleaned full dataset/PG_cleaned\Year.clu
+  described / cited only partition: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/5_Cleaned full dataset/PG_cleaned\DC.clu
+  number of pages vector: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/5_Cleaned full dataset/PG_cleaned\NP.vec
+  citation network: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/5_Cleaned full dataset/PG_cleaned\Cite.net
+  works X journals network: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/5_Cleaned full dataset/PG_cleaned\WJ.net
+  works X keywords network: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/5_Cleaned full dataset/PG_cleaned\WK.net
+  works X authors  network: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/5_Cleaned full dataset/PG_cleaned\WA.net
+  finished: Tue Oct 27 17:14:06 2026
+  time used:  0:00:06.497000
+```
+
+### RG
+
+```
+started: Tue Oct 27 17:16:07 2026
+
+60 : MARTIN_J(2011):  -  2026-10-27 17:16:12.072000
+>>> End of processing of WoS file
+number of works      =  2504
+number of authors    =  1890
+number of journals   =  748
+number of keywords   =  502
+number of records    =  60
+number of duplicates =  0
+clean WoS data  : clean.WoS
+works + titles  : titles.csv
+works index file: vtxIndex.txt
+```
+```
+*** FILES:
+year of publication partition: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/5_Cleaned full dataset/RG_cleaned\Year.clu
+described / cited only partition: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/5_Cleaned full dataset/RG_cleaned\DC.clu
+number of pages vector: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/5_Cleaned full dataset/RG_cleaned\NP.vec
+citation network: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/5_Cleaned full dataset/RG_cleaned\Cite.net
+works X journals network: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/5_Cleaned full dataset/RG_cleaned\WJ.net
+works X keywords network: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/5_Cleaned full dataset/RG_cleaned\WK.net
+works X authors  network: C:/Users/d_mal/YandexDisk-dmaltseva@hse.ru/Гранты РНФ/2025 Грант 118/DATA/ДАННЫЕ/5_Cleaned full dataset/RG_cleaned\WA.net
+finished: Tue Oct 27 17:16:12 2026
+time used:  0:00:05.393000
+```
+
 ## Итерация 1 
 ### Поиск по широким запросам
 Дарья: 
