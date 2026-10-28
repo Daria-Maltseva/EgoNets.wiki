@@ -9,9 +9,15 @@
 * Поиск основного пути (Main path) 
 * Поиск ключевых путей (Key Routes) 
 
+Предварительный анализ: 
 [[Network generators|ng]]    
 [[Position generators|pg]]    
-[[Resource generators|rg]]  
+[[Resource generators|rg]]      
+
+Финальный анализ:    
+[[Network generators|ng_fin]]    
+[[Position generators|pg_fin]]    
+[[Resource generators|rg_fin]]     
 
 # Keywords co-occurence networks    
 
