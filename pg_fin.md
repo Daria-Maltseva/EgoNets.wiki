@@ -9,7 +9,7 @@ _Вот эти статьи не распознались из-за ö, ä, ô, 
 - **Есть в массиве данных** (нахожу по названию), в сети есть узел `VГ¶LKER_B(1999)42:17`. Эту статью мы добавляли специально во время saturation search. Нужно поправить в написании, чтобы было как другие (VOLKER). 
 
 2. Hällsten, M., Edling, C., & Rydgren, J. (2015). The effects of specific occupations in position generator measures of social capital. Social Networks, 40, 55-63.
-- **Есть в массиве (нахожу по названию) **- видимо, она попала сразу по ключевым словам; в сети есть узел HГ¤LLSTE_M(2015)40:55. Нужно поправить в написании, чтобы было как другие (HALLSTEN) и сделать merge. 
+- **Есть в массиве (нахожу по названию) ** - видимо, она попала сразу по ключевым словам; в сети есть узел HГ¤LLSTE_M(2015)40:55. Нужно поправить в написании, чтобы было как другие (HALLSTEN) и сделать merge. 
 
 3. Côté, R. R., & Erickson, B. H. (2009). Untangling the roots of tolerance: How forms of social capital shape attitudes toward ethnic minorities and immigrants. American Behavioral Scientist, 52(12), 1664-1689.
 - По названию в массиве не нахожу. В файле на добавление saturation search тоже не нахожу. Есть в файле с сетью узел под именем "CГґTГ©_R(2009)52:1664" (значит только цитируемая статья в поле CR). 
