@@ -58,4 +58,74 @@ _Распознана, но не цитирует никого нашего (т�
       
 Знак Г¤ -> a: 
 - HГ¤LLSTE - HALLSTEN
-     
+
+### Трансформация сети 
+После разговора с Антоном зафиксировали, что мы делаем правки в файле `Cite.net`.     
+- Все вхождения Г¶ меняю на O.     
+- Все вхождения Г¤ меняю на A.      
+Проверяем:   
+VOLKER   
+```
+Input: VOLKER
+Possible Matching: VOLKER_B(1999)42:17 (370) (та самая работа) 
+
+Input: VOLKER
+Possible Matching: VOLKER_B(2008)SH-48:325 (420)
+
+Input: VOLKER
+Possible Matching: VOLKER_B(2008): (752)
+
+Input: VOLKER
+Possible Matching: VOLKER_B(2016)47:47 (753)
+
+Input: VOLKER
+Possible Matching: VOLKER_B(2020)8:313 (756)
+
+Input: VOLKER
+Possible Matching: VOLKER_B(2008)47:525 (1366)
+
+Input: VOLKER
+Possible Matching: VOLKER_B(2001)13:397 (1988)
+
+Input: VOLKER
+Possible Matching: VOLKER_B(2003):172 (2521)
+
+Input: VOLKER
+Possible Matching: VOLKER(0):000169939904200102 (3410)
+
+Input: VOLKER
+Possible Matching: VOLKER(0):B (3411)
+
+Input: VOLKER
+Possible Matching: VOLKER(0):a018217 (3574)
+
+Input: VOLKER
+Possible Matching: VOLKER_B(1995)4:629 (3575)
+
+Input: VOLKER
+Possible Matching: VOLKER_B(1997): (3576)
+
+Input: VOLKER
+Possible Matching: VOLKER(0):B. (3577)
+```
+Другой работы 1999 года (которая раньше писалась через О, выходит, нет).      
+
+HALLSTEN     
+```
+Input: HГ¤LLSTE - не находится 
+
+Input: HALLSTE
+Possible Matching: HALLSTE_M(2015)40:55 (581)
+
+Input: HALLSTE
+Possible Matching: HALLSTE_M(2017)61:234 (942)
+
+Input: HALLSTE
+Possible Matching: HALLSTEN_M(2017):1 (2474)
+
+Input: HALLSTE
+Possible Matching: HALLSTE(0):002 (3449)
+```
+Можно обратить внимание, что есть два варианта имени в названиях узлов - HALLSTE и HALLSTEN. Это связано с тем, что в названии указывается 8 знаков имени (HГ¤LLSTE = 8 знаков, после замены стало 7).     
+
+Судя по всему, никаких параллельных узлов (с одной и той же работой, но различающихся в наименовании) у нас не было, иначе мы бы увидели одинаковые названия узлов с разными номерами. 
