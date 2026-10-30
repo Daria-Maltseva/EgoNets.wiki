@@ -375,8 +375,22 @@ Frequency distribution of cluster values:
 
 
 ## SPC weights 
-
+Проверяем наличие компонентов - их нет.    
 
 ### Main path 
+18 узлов (тот же самый результат) 
+<img width="970" height="691" alt="MP" src="https://github.com/user-attachments/assets/fd435148-a65f-4e89-9fca-eb136ec52e27" />
 
 ### Key routes 
+56 узлов (тот же самый результат) 
+<img width="970" height="691" alt="KR" src="https://github.com/user-attachments/assets/adb891b0-b246-44d0-9633-bc88e8fd9197" />
+
+### Main path through
+
+Посмотрим, где относительно основного пути находятся статьи, отобранные Антоном - 4 главные:     
+```
+VOLKER_B(1999)42:17 (132)  
+HALLSTE_M(2015)40:55 (194)      
+CГґTГ©_R(2009)52:1664 (125 в CiteB - Citation weights) - тут я не поменяла символы, но он такой один встречается    
+HГ¤LLSTE_M(2017)61:234  (HALLSTE_M(2017)61:234 (942) - только в полной сети  
+```
