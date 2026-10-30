@@ -383,7 +383,7 @@ Frequency distribution of cluster values:
 
 ### Key routes 
 56 узлов (тот же самый результат) 
-<img width="970" height="691" alt="KR" src="https://github.com/user-attachments/assets/adb891b0-b246-44d0-9633-bc88e8fd9197" />
+<img width="970" height="691" alt="KR" src="https://github.com/user-attachments/assets/1b2d07ff-eaae-4f7d-ae82-dadc5bf6e5e2" />
 
 ### Main path through
 
