@@ -393,7 +393,7 @@ Frequency distribution of cluster values:
 * HALLSTE_M(2015)40:55 (194 в CiteB - Citation weights)       
 * CГґTГ©_R(2009)52:1664 (125 в CiteB - Citation weights); тут я не поменяла символы, но он такой один встречается    
 * HALLSTE_M(2017)61:234 (942 - только в полной сети, в сокращенной сети этой работы нет)    
-```
+
 Для того, чтобы выделить эти узлы в кластер: 
 ```
 Partition - Create constant partition [0] 
