@@ -388,9 +388,33 @@ Frequency distribution of cluster values:
 ### Main path through
 
 Посмотрим, где относительно основного пути находятся статьи, отобранные Антоном - 4 главные:     
+
+* VOLKER_B(1999)42:17 (132 в CiteB - Citation weights)  
+* HALLSTE_M(2015)40:55 (194 в CiteB - Citation weights)       
+* CГґTГ©_R(2009)52:1664 (125 в CiteB - Citation weights); тут я не поменяла символы, но он такой один встречается    
+* HALLSTE_M(2017)61:234 (942 - только в полной сети, в сокращенной сети этой работы нет)    
 ```
-VOLKER_B(1999)42:17 (132)  
-HALLSTE_M(2015)40:55 (194)      
-CГґTГ©_R(2009)52:1664 (125 в CiteB - Citation weights) - тут я не поменяла символы, но он такой один встречается    
-HГ¤LLSTE_M(2017)61:234  (HALLSTE_M(2017)61:234 (942) - только в полной сети  
+Для того, чтобы выделить эти узлы в кластер: 
 ```
+Partition - Create constant partition [0] 
+Открываем Partition и меняем номера для узлов 125, 132, 194 
+Partition - Make cluster - Vertices from selected cluster [1]
+Acyclic network - ... - Through vertices in cluster [1]
+```
+Получаем результат - 28 узлов (MP_through cluster_1): 
+<img width="970" height="691" alt="MP_through cluster_1" src="https://github.com/user-attachments/assets/21bba987-3bd9-4756-a573-13ee6515a3ed" />
+
+А теперь найдем все статьи, которые мы упоминали в части 1 (номера по сети CiteB - Citation weights):     
+* VOLKER_B(1999)42:17 (132)     
+* HALLSTE_M(2015)40:55 (194)       
+* CГґTГ©_R(2009)52:1664 (125) 
+* ENNS_S(2008):255 (173) 
+* FLAP_H(2008):65 (288) 
+* MCDONALD_S(2010)25:335 (147) 
+* ERICKSON_B(1996)102:217 (139) 
+* VANTUBER_F(2015)49:521 (281) - 
+* MCDONALD_S(2009)56:385 (148) 
+* LI_Y(2008)59:391 (41)    
+Получаем сеть из 74 узлов (MP_through cluster_2)
+<img width="970" height="691" alt="MP_through cluster_2" src="https://github.com/user-attachments/assets/d3989ba7-d801-445a-acd4-fa7b56c40df8" />
+
