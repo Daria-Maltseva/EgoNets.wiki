@@ -418,3 +418,42 @@ Acyclic network - ... - Through vertices in cluster [1]
 Получаем сеть из 74 узлов (MP_through cluster_2)
 <img width="970" height="691" alt="MP_through cluster_2" src="https://github.com/user-attachments/assets/d3989ba7-d801-445a-acd4-fa7b56c40df8" />
 
+### Discussion 
+По результатам этого анализа возникло сомнение: 
+```
+В key routs по кластеру (самая последняя картинка) Erickson 1996 и Volker & Flap 1999 не связаны с Lin & Dumin 1986, хотя они его, конечно, цитируют... Есть ощущение, что какие-то связи в основании ключевого пути по неравенству все еще пропущены.
+```
+* VOLKER_B(1999)42:17 (132) (370 в большой сети)       
+* ERICKSON_B(1996)102:217 (139) (384 в большой сети)       
+* LIN_N(1986)8:365 (54)      
+По идее, это все статьи с полным описанием, т.к. они оранжевые, и от них отходят узлы фиолетового цвета. 
+
+Для VOLKER:     
+Файл с данными:     
+```
+   LIN, N, 1981, SOC FORCES, V59, P1163, DOI 10.2307/2577987
+   LIN, N, 1986, SOC NETWORKS, V8, P365, DOI 10.1016/0378-8733(86)90003-1
+   LIN N, 1989, UNPUB STATUS ATTAINM 
+```
+Сеть:
+<img width="1294" height="160" alt="image" src="https://github.com/user-attachments/assets/8c122edc-c131-426b-8c9b-b42b356638ea" />
+
+То есть получается, что эти статьи корректно не перевелись в короткие записи. 
+
+Для ERICKSON:    
+Файл с данными: 
+```
+LIN, N, 1986, SOC NETWORKS, V8, P365, DOI 10.1016/0378-8733(86)90003-1
+   Lin, Nan., 1982, Social Structure and Network Analysis, P131
+```
+Сеть:    
+<img width="1610" height="144" alt="image" src="https://github.com/user-attachments/assets/e89791c9-ae66-4bcf-bfbc-0b4c46a6816a" />
+
+Вот такая ерунда.     
+
+Добавим эти связи в сети `CiteB_anon.net`. 
+132 54 1       
+139 54 1        
+
+В таком случае Main path получается тот же самый, а Key Routes чуть меняется (MP_2): 
+<img width="970" height="691" alt="KR_2" src="https://github.com/user-attachments/assets/346d2560-24cf-48dd-8c44-12e8ccd0fcf2" />
