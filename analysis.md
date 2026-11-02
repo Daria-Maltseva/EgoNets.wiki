@@ -27,8 +27,14 @@
 * Сеть КК - отсечение по пороговому значению 
 * Сеть KKn (нормализованная) - Island approach и выделение main island 
 
+Предварительный анализ:     
 [[Network generators|kw_ng]]    
 [[Position generators|kw_pg]]    
-[[Resource generators|kw_rg]]  
+[[Resource generators|kw_rg]]     
+
+Финальный анализ:   
+[[Network generators|kw_ng_fin]]     
+[[Position generators|kw_pg_fin]]      
+[[Resource generators|kw_rg_fin]]    
 
 TBD: Анализ на объединенном наборе данных (Main Path, Key Routes)   
