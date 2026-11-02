@@ -451,9 +451,9 @@ LIN, N, 1986, SOC NETWORKS, V8, P365, DOI 10.1016/0378-8733(86)90003-1
 
 Вот такая ерунда.     
 
-Добавим эти связи в сети `CiteB_anon.net`. 
-132 54 1       
-139 54 1        
+Добавим эти связи в сети `CiteB_anon.net`.         
+132 54 1         
+139 54 1         
 
 В таком случае Main path получается тот же самый, а Key Routes чуть меняется (MP_2): 
 <img width="970" height="691" alt="KR_2" src="https://github.com/user-attachments/assets/346d2560-24cf-48dd-8c44-12e8ccd0fcf2" />
