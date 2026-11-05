@@ -36,5 +36,6 @@
 [[Network generators|kw_ng_fin]]     
 [[Position generators|kw_pg_fin]]      
 [[Resource generators|kw_rg_fin]]    
+[[Keywords distribution|kw_dist]]   
 
 TBD: Анализ на объединенном наборе данных (Main Path, Key Routes)   
