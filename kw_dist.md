@@ -1,8 +1,8 @@
 # Keywords distribution 
 Partition - Indegree    
-WK - Partition into 2 modes   
-Extract SubPartition (keywords mode) 
-Save 3 partitoons in csv file 
+WK - Partition into 2 modes       
+Extract SubPartition (keywords mode)       
+Save 3 partitoons in csv file       
 
 Plot: 
 ```
