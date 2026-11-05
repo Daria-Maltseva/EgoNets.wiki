@@ -456,4 +456,46 @@ LIN, N, 1986, SOC NETWORKS, V8, P365, DOI 10.1016/0378-8733(86)90003-1
 139 54 1         
 
 В таком случае Main path получается тот же самый, а Key Routes чуть меняется (MP_2): 
-<img width="970" height="691" alt="KR_2" src="https://github.com/user-attachments/assets/346d2560-24cf-48dd-8c44-12e8ccd0fcf2" />
+<img width="970" height="691" alt="KR_2" src="https://github.com/user-attachments/assets/346d2560-24cf-48dd-8c44-12e8ccd0fcf2" /> 
+
+### Правка картинки 
+Т.к. работы "в подвале" ссылаются на одну и ту же работу Лина, то мы объединим два узла:    
+* LIN_N(2001): (4)
+* LIN_N(2001):CBO9780511815447 (8)
+Получаем узел #LIN_N(2001): (1)  
+
+Дальше выстроим потерянные связи на основе информации от Антона: 
+<img width="1007" height="904" alt="image" src="https://github.com/user-attachments/assets/f6b876dc-9dbb-4d33-b779-40839492c337" />
+
+```
+Input: MOORE_S(2009)
+Possible Matching: MOORE_S(2009)31:175 (3)
+
+Input: MOORE_S(2009)
+Possible Matching: MOORE_S(2009)15:1071 (19)
+
+Input: SONG_L(2009)
+Possible Matching: SONG_L(2009)50:149 (10)
+
+Input: BEHTOUI_A(2007)
+Possible Matching: BEHTOUI_A(2007)9:383 (29)
+
+Input: VOLKER_B(1999)
+Possible Matching: VOLKER_B(1999)42:17 (28)
+
+Input: ERICKSON_B(1996)
+Possible Matching: ERICKSON_B(1996)102:217 (30)
+
+Input: LIN_N(1986)
+Possible Matching: LIN_N(1986)8:365 (7)
+```
+Добавим связи: 
+```
+3 1 1
+19 1 1
+10 1 1 
+29 1 1 
+1 28 1 
+```
+<img width="970" height="691" alt="KR_2_upd" src="https://github.com/user-attachments/assets/f28a32e7-65d3-4586-b1a3-ea8285dc235a" />
+
