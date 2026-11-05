@@ -499,3 +499,5 @@ Possible Matching: LIN_N(1986)8:365 (7)
 ```
 <img width="970" height="691" alt="KR_2_upd" src="https://github.com/user-attachments/assets/f28a32e7-65d3-4586-b1a3-ea8285dc235a" />
 
+Если удалить все узлы с outdegree = 0, получается так: 
+<img width="970" height="691" alt="KR_2_upd_Outdeg0" src="https://github.com/user-attachments/assets/2a7ea6ec-4cb9-431b-94d9-971cc87c490d" />
