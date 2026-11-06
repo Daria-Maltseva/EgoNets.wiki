@@ -1,4 +1,5 @@
 # NG 
+## Old data 
 All: 
 ```
 67. C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\Гранты РНФ\2025 Грант 118\DATA\ДАННЫЕ\4_Full dataset\NG\Networks_NG_full\Year.clu (9331)
@@ -430,3 +431,106 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum        73  100.0000
 ```
+
+## New Data 
+### Hits 
+```
+## Three distributions - HITS 
+
+read_clu <- function(path) {
+  Y <- read.csv(path, header = FALSE, skip = 2)$V1
+  tab <- table(Y)
+  data.frame(year = as.integer(names(tab)),
+             freq = as.integer(tab))
+}
+
+d1 <- read_clu("./NG_Year_DC1.clu")
+d2 <- read_clu("./PG_Year_DC1.clu")
+d3 <- read_clu("./RG_Year_DC1.clu")
+
+# общий диапазон лет
+# all_years <- 1965:2018   
+# или min/max по всем трём, если хотите автоматически
+all_years <- seq(min(c(d1$year,d2$year,d3$year)),
+                 max(c(d1$year,d2$year,d3$year)))
+
+# выравниваем: для каждого года берём частоту, если её нет — NA
+align <- function(d, years) {
+  out <- d$freq[match(years, d$year)]   # тут получаются NA там, где года нет
+  out[is.na(out)] <- 0                   # заменяем NA на 0
+  out
+}
+
+# align <- function(d, years) {
+#   d$freq[match(years, d$year)]
+# }
+
+y1 <- align(d1, all_years)
+y2 <- align(d2, all_years)
+y3 <- align(d3, all_years)
+
+# plot 
+
+plot(all_years, y1, type = "l", col = "black", lwd = 2,
+     ylim = range(c(y1, y2, y3), na.rm = TRUE),
+     xaxt = "n",                       # <- отключаем автоось X
+     xlab = "Year", ylab = "Hits", main = "Hits per year")
+
+lines(all_years, y2, type = "l", col = "red",  lwd = 2)
+lines(all_years, y3, type = "l", col = "blue", lwd = 2)
+
+axis(1, at = seq(1980, 2026, by = 5))  # <- своя ось X каждые 5 лет
+
+legend("topleft", legend = c("NG","PG","RG"),
+       col = c("black","red","blue"), lwd = 2)
+```
+<img width="695" height="440" alt="Rplot_Years_Hits" src="https://github.com/user-attachments/assets/1d2722f1-e1cb-4994-88bd-162bff5eea85" />
+
+## Cited only 
+```
+## Three distributions - Cited Only 
+
+read_clu <- function(path) {
+  Y <- read.csv(path, header = FALSE, skip = 2)$V1
+  tab <- table(Y)
+  data.frame(year = as.integer(names(tab)),
+             freq = as.integer(tab))
+}
+
+d1 <- read_clu("./NG_Year_DC0.clu")
+d2 <- read_clu("./PG_Year_DC0.clu")
+d3 <- read_clu("./RG_Year_DC0.clu")
+
+# общий диапазон лет
+all_years <- 1980:2026   
+# или min/max по всем трём, если хотите автоматически
+#all_years <- seq(min(c(d1$year,d2$year,d3$year)),
+                 #max(c(d1$year,d2$year,d3$year)))
+
+# выравниваем: для каждого года берём частоту, если её нет — NA
+align <- function(d, years) {
+  out <- d$freq[match(years, d$year)]   # тут получаются NA там, где года нет
+  out[is.na(out)] <- 0                   # заменяем NA на 0
+  out
+}
+
+y1 <- align(d1, all_years)
+y2 <- align(d2, all_years)
+y3 <- align(d3, all_years)
+
+# plot 
+
+plot(all_years, y1, type = "l", col = "black", lwd = 2,
+     ylim = range(c(y1, y2, y3), na.rm = TRUE),
+     xaxt = "n",                       # <- отключаем автоось X
+     xlab = "Year", ylab = "Cited only", main = "Cited only papers per year")
+
+lines(all_years, y2, type = "l", col = "red",  lwd = 2)
+lines(all_years, y3, type = "l", col = "blue", lwd = 2)
+
+axis(1, at = seq(1980, 2026, by = 5))  # <- своя ось X каждые 5 лет
+
+legend("topleft", legend = c("NG","PG","RG"),
+       col = c("black","red","blue"), lwd = 2)
+```
+<img width="695" height="440" alt="Rplot_Years_CitedOnly" src="https://github.com/user-attachments/assets/6e1e840c-1393-4efb-aaf9-aa52f2eac348" />
