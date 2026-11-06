@@ -433,6 +433,10 @@ Frequency distribution of cluster values:
 ```
 
 ## New Data 
+Partition Year      
+Partition DC       
+SubPartitions Year DC0 / DC1     
+
 ### Hits 
 ```
 ## Three distributions - HITS 
