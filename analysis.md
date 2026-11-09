@@ -18,6 +18,7 @@
 [[Network generators|ng_fin]]    
 [[Position generators|pg_fin]]    
 [[Resource generators|rg_fin]]     
+[[Citation distribution|cite]]      
 
 # Keywords co-occurence networks    
 
