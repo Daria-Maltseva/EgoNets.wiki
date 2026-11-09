@@ -565,6 +565,8 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum        60  100.0000
 ```
+## Distributions 
+```
 ## Three distributions - HITS 
 
 read_clu <- function(path) {
