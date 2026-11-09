@@ -438,7 +438,6 @@ Partition DC
 SubPartitions Year DC0 / DC1     
 
 ### Hits 
-```
 ## Tables 
 
 NG:       
