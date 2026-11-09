@@ -58,3 +58,10 @@ d3 <- read.csv("./RG_Cite_Indeg_UPD.vec",header=FALSE,skip=1)$V1
 t3 <- table(d3)
 t3
 ```
+<img width="437" height="440" alt="Cite_Indegree_UPD2" src="https://github.com/user-attachments/assets/cdddc224-2787-4f66-a98a-cef58409181e" />
+
+
+Zero values for hits: 
+NG = 115 works 
+PG = 42 works 
+RG = 32 works 
