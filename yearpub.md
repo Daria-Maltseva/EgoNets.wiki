@@ -437,8 +437,8 @@ Partition Year
 Partition DC       
 SubPartitions Year DC0 / DC1     
 
-### Hits 
-## Tables 
+## Hits 
+### Tables 
 
 NG:       
 ```
@@ -564,7 +564,7 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum        60  100.0000
 ```
-## Distributions 
+### Distributions 
 ```
 ## Three distributions - HITS 
 
